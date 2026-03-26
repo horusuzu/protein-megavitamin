@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "protein-megavitamin",
+    "name": "藤川メソッド習慣化",
     "slug": "protein-megavitamin",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,9 +12,13 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "tokyo.burningtribe.megavitamin",
+      "buildNumber": "1"
     },
     "android": {
+      "package": "tokyo.burningtribe.megavitamin",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -25,6 +29,25 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "protein-megavitamin",
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyy",
+          "iosAppId": "ca-app-pub-xxxxxxxxxxxxxxxx~yyyyyyyyyy"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "61992b51-eaae-4fe3-9e04-1d88e5a49cf7"
+      }
+    },
+    "owner": "suzuo"
   }
 }
